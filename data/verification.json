@@ -2486,30 +2486,57 @@
   ],
   "candidates": [
     {
-      "code": "6225",
-      "officialReason": "115年11月18日至115年11月30日等九個營業日已有五次",
+      "code": "1560",
+      "officialReason": "115年11月30日至115年12月1日連續二次",
       "reconstructed": {
         "official": true,
         "paths": [
-          "連續五日",
-          "十日內六日"
+          "第一款連續三日"
         ],
-        "firstStreak": 0,
-        "anyStreak": 4,
-        "tenCount": 6,
-        "thirtyCount": 6
+        "firstStreak": 2,
+        "anyStreak": 2,
+        "tenCount": 2,
+        "thirtyCount": 2
       }
     },
     {
-      "code": "7827",
-      "officialReason": "115年11月27日至115年11月30日連續二次",
+      "code": "3653",
+      "officialReason": "115年11月30日至115年12月1日連續二次",
+      "reconstructed": {
+        "official": true,
+        "paths": [
+          "第一款連續三日"
+        ],
+        "firstStreak": 2,
+        "anyStreak": 2,
+        "tenCount": 2,
+        "thirtyCount": 2
+      }
+    },
+    {
+      "code": "6902",
+      "officialReason": "115年11月30日至115年12月1日連續二次",
+      "reconstructed": {
+        "official": true,
+        "paths": [
+          "第一款連續三日"
+        ],
+        "firstStreak": 2,
+        "anyStreak": 2,
+        "tenCount": 3,
+        "thirtyCount": 3
+      }
+    },
+    {
+      "code": "9103",
+      "officialReason": "115年11月19日至115年12月1日等九個營業日已有五次115年10月20日至115年12月1日等二十九個營業日已有十一次",
       "reconstructed": {
         "official": true,
         "paths": [],
         "firstStreak": 0,
-        "anyStreak": 0,
-        "tenCount": 2,
-        "thirtyCount": 2
+        "anyStreak": 2,
+        "tenCount": 5,
+        "thirtyCount": 11
       }
     },
     {
