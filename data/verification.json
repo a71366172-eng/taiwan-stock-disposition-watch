@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "kind": "Historical announcement arithmetic reconciliation, not prediction backtest",
-  "compared": 363,
-  "skipped": 51,
+  "compared": 368,
+  "skipped": 52,
   "failures": [],
   "checks": [
     {
@@ -66,6 +66,13 @@
       "date": "2026-09-23",
       "announced": 27.17,
       "calculated": 27.17,
+      "pass": true
+    },
+    {
+      "code": "1623",
+      "date": "2026-12-04",
+      "announced": 33.66,
+      "calculated": 33.66,
       "pass": true
     },
     {
@@ -686,6 +693,13 @@
     },
     {
       "code": "2485",
+      "date": "2026-12-04",
+      "announced": 34.04,
+      "calculated": 34.04,
+      "pass": true
+    },
+    {
+      "code": "2485",
       "date": "2026-12-03",
       "announced": 46.02,
       "calculated": 46.02,
@@ -1302,6 +1316,13 @@
     },
     {
       "code": "4576",
+      "date": "2026-12-04",
+      "announced": 30.67,
+      "calculated": 30.67,
+      "pass": true
+    },
+    {
+      "code": "4576",
       "date": "2026-12-03",
       "announced": 32.73,
       "calculated": 32.73,
@@ -1627,6 +1648,13 @@
       "date": "2026-10-20",
       "announced": 34.86,
       "calculated": 34.86,
+      "pass": true
+    },
+    {
+      "code": "6272",
+      "date": "2026-12-04",
+      "announced": 43.3,
+      "calculated": 43.3,
       "pass": true
     },
     {
@@ -2499,6 +2527,13 @@
     },
     {
       "code": "8466",
+      "date": "2026-12-04",
+      "announced": 39.42,
+      "calculated": 39.42,
+      "pass": true
+    },
+    {
+      "code": "8466",
       "date": "2026-12-03",
       "announced": 33.4,
       "calculated": 33.4,
@@ -2549,98 +2584,34 @@
   ],
   "candidates": [
     {
-      "code": "2313",
-      "officialReason": "115年12月1日至115年12月2日連續二次",
+      "code": "2367",
+      "officialReason": "115年12月2日至115年12月3日連續二次",
       "reconstructed": {
         "official": true,
         "paths": [],
         "firstStreak": 0,
         "anyStreak": 0,
-        "tenCount": 0,
-        "thirtyCount": 0
-      }
-    },
-    {
-      "code": "2314",
-      "officialReason": "115年11月27日至115年12月2日連續四次",
-      "reconstructed": {
-        "official": true,
-        "paths": [],
-        "firstStreak": 0,
-        "anyStreak": 0,
-        "tenCount": 4,
-        "thirtyCount": 6
-      }
-    },
-    {
-      "code": "2485",
-      "officialReason": "115年12月1日至115年12月2日連續二次",
-      "reconstructed": {
-        "official": true,
-        "paths": [],
-        "firstStreak": 0,
-        "anyStreak": 0,
-        "tenCount": 0,
-        "thirtyCount": 0
-      }
-    },
-    {
-      "code": "6908",
-      "officialReason": "115年12月1日至115年12月2日連續二次",
-      "reconstructed": {
-        "official": true,
-        "paths": [],
-        "firstStreak": 0,
-        "anyStreak": 0,
-        "tenCount": 0,
-        "thirtyCount": 0
-      }
-    },
-    {
-      "code": "3441",
-      "officialReason": "115年11月30日至115年12月03日連續四次115年11月23日至115年12月03日等九個營業日已有五次",
-      "reconstructed": {
-        "official": true,
-        "paths": [
-          "連續五日"
-        ],
-        "firstStreak": 1,
-        "anyStreak": 4,
-        "tenCount": 5,
-        "thirtyCount": 5
-      }
-    },
-    {
-      "code": "3491",
-      "officialReason": "115年11月30日至115年12月03日連續四次",
-      "reconstructed": {
-        "official": true,
-        "paths": [
-          "連續五日"
-        ],
-        "firstStreak": 1,
-        "anyStreak": 4,
-        "tenCount": 4,
-        "thirtyCount": 4
-      }
-    },
-    {
-      "code": "4533",
-      "officialReason": "115年12月02日至115年12月03日連續二次",
-      "reconstructed": {
-        "official": true,
-        "paths": [
-          "第一款連續三日"
-        ],
-        "firstStreak": 2,
-        "anyStreak": 2,
         "tenCount": 2,
         "thirtyCount": 2
       }
     },
     {
-      "code": "6870",
-      "officialReason": "115年12月02日至115年12月03日連續二次",
+      "code": "8996",
+      "officialReason": "115年12月2日至115年12月3日連續二次",
+      "reconstructed": {
+        "official": true,
+        "paths": [
+          "第一款連續三日"
+        ],
+        "firstStreak": 3,
+        "anyStreak": 3,
+        "tenCount": 4,
+        "thirtyCount": 4
+      }
+    },
+    {
+      "code": "3105",
+      "officialReason": "115年12月03日至115年12月04日連續二次",
       "reconstructed": {
         "official": true,
         "paths": [
@@ -2649,7 +2620,7 @@
         "firstStreak": 2,
         "anyStreak": 2,
         "tenCount": 2,
-        "thirtyCount": 5
+        "thirtyCount": 3
       }
     }
   ]
