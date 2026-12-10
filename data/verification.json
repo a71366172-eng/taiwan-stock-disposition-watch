@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "kind": "Historical announcement arithmetic reconciliation, not prediction backtest",
-  "compared": 374,
+  "compared": 373,
   "skipped": 50,
   "failures": [],
   "checks": [
@@ -496,13 +496,6 @@
       "pass": true
     },
     {
-      "code": "2426",
-      "date": "2026-08-26",
-      "announced": 41.54,
-      "calculated": 41.54,
-      "pass": true
-    },
-    {
       "code": "2455",
       "date": "2026-11-06",
       "announced": -39.85,
@@ -871,6 +864,13 @@
       "date": "2026-09-04",
       "announced": -25.93,
       "calculated": -25.93,
+      "pass": true
+    },
+    {
+      "code": "3051",
+      "date": "2026-12-10",
+      "announced": 38.32,
+      "calculated": 38.32,
       "pass": true
     },
     {
@@ -1602,13 +1602,6 @@
       "pass": true
     },
     {
-      "code": "6225",
-      "date": "2026-08-26",
-      "announced": 36.04,
-      "calculated": 36.04,
-      "pass": true
-    },
-    {
       "code": "6226",
       "date": "2026-09-21",
       "announced": 41.39,
@@ -2239,13 +2232,6 @@
       "pass": true
     },
     {
-      "code": "6949",
-      "date": "2026-08-26",
-      "announced": 35.77,
-      "calculated": 35.77,
-      "pass": true
-    },
-    {
       "code": "6957",
       "date": "2026-10-07",
       "announced": 28.79,
@@ -2404,6 +2390,13 @@
       "date": "2026-11-04",
       "announced": -27.23,
       "calculated": -27.23,
+      "pass": true
+    },
+    {
+      "code": "7765",
+      "date": "2026-12-10",
+      "announced": 27.06,
+      "calculated": 27.06,
       "pass": true
     },
     {
@@ -2627,7 +2620,7 @@
   "candidates": [
     {
       "code": "3491",
-      "officialReason": "115年11月27日至115年12月09日等九個營業日已有五次",
+      "officialReason": "115年11月30日至115年12月10日等九個營業日已有五次",
       "reconstructed": {
         "official": true,
         "paths": [],
@@ -2638,8 +2631,8 @@
       }
     },
     {
-      "code": "8155",
-      "officialReason": "115年12月08日至115年12月09日連續二次",
+      "code": "3529",
+      "officialReason": "115年12月09日至115年12月10日連續二次",
       "reconstructed": {
         "official": true,
         "paths": [
@@ -2649,6 +2642,34 @@
         "anyStreak": 2,
         "tenCount": 2,
         "thirtyCount": 2
+      }
+    },
+    {
+      "code": "6690",
+      "officialReason": "115年12月09日至115年12月10日連續二次",
+      "reconstructed": {
+        "official": true,
+        "paths": [
+          "第一款連續三日"
+        ],
+        "firstStreak": 2,
+        "anyStreak": 2,
+        "tenCount": 2,
+        "thirtyCount": 2
+      }
+    },
+    {
+      "code": "7714",
+      "officialReason": "115年12月09日至115年12月10日連續二次",
+      "reconstructed": {
+        "official": true,
+        "paths": [
+          "第一款連續三日"
+        ],
+        "firstStreak": 2,
+        "anyStreak": 2,
+        "tenCount": 3,
+        "thirtyCount": 3
       }
     }
   ]
