@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "kind": "Historical announcement arithmetic reconciliation, not prediction backtest",
-  "compared": 373,
+  "compared": 375,
   "skipped": 50,
   "failures": [],
   "checks": [
@@ -363,17 +363,17 @@
       "pass": true
     },
     {
-      "code": "2351",
-      "date": "2026-08-27",
-      "announced": 27.34,
-      "calculated": 27.34,
-      "pass": true
-    },
-    {
       "code": "2355",
       "date": "2026-11-13",
       "announced": 32.82,
       "calculated": 32.82,
+      "pass": true
+    },
+    {
+      "code": "2360",
+      "date": "2026-12-11",
+      "announced": -27.82,
+      "calculated": -27.82,
       "pass": true
     },
     {
@@ -409,6 +409,13 @@
       "date": "2026-12-02",
       "announced": 32.18,
       "calculated": 32.18,
+      "pass": true
+    },
+    {
+      "code": "2368",
+      "date": "2026-12-11",
+      "announced": -37.35,
+      "calculated": -37.35,
       "pass": true
     },
     {
@@ -489,13 +496,6 @@
       "pass": true
     },
     {
-      "code": "2426",
-      "date": "2026-08-27",
-      "announced": 37,
-      "calculated": 37,
-      "pass": true
-    },
-    {
       "code": "2455",
       "date": "2026-11-06",
       "announced": -39.85,
@@ -521,6 +521,13 @@
       "date": "2026-09-01",
       "announced": 33.12,
       "calculated": 33.12,
+      "pass": true
+    },
+    {
+      "code": "2465",
+      "date": "2026-12-11",
+      "announced": -32.26,
+      "calculated": -32.26,
       "pass": true
     },
     {
@@ -839,6 +846,13 @@
       "pass": true
     },
     {
+      "code": "3017",
+      "date": "2026-12-11",
+      "announced": -27.38,
+      "calculated": -27.38,
+      "pass": true
+    },
+    {
       "code": "3026",
       "date": "2026-11-19",
       "announced": -42.14,
@@ -864,6 +878,13 @@
       "date": "2026-09-04",
       "announced": -25.93,
       "calculated": -25.93,
+      "pass": true
+    },
+    {
+      "code": "3051",
+      "date": "2026-12-11",
+      "announced": 32.84,
+      "calculated": 32.84,
       "pass": true
     },
     {
@@ -917,6 +938,13 @@
     },
     {
       "code": "3167",
+      "date": "2026-12-11",
+      "announced": -26.78,
+      "calculated": -26.78,
+      "pass": true
+    },
+    {
+      "code": "3167",
       "date": "2026-11-20",
       "announced": -52.09,
       "calculated": -52.09,
@@ -927,6 +955,13 @@
       "date": "2026-11-19",
       "announced": -42.4,
       "calculated": -42.4,
+      "pass": true
+    },
+    {
+      "code": "3189",
+      "date": "2026-12-11",
+      "announced": -35.69,
+      "calculated": -35.69,
       "pass": true
     },
     {
@@ -1224,6 +1259,13 @@
       "pass": true
     },
     {
+      "code": "3665",
+      "date": "2026-12-11",
+      "announced": -30.98,
+      "calculated": -30.98,
+      "pass": true
+    },
+    {
       "code": "3701",
       "date": "2026-10-08",
       "announced": 33.15,
@@ -1455,52 +1497,10 @@
       "pass": true
     },
     {
-      "code": "6108",
-      "date": "2026-11-17",
-      "announced": 35.36,
-      "calculated": 35.36,
-      "pass": true
-    },
-    {
-      "code": "6108",
-      "date": "2026-11-16",
-      "announced": 42.62,
-      "calculated": 42.62,
-      "pass": true
-    },
-    {
-      "code": "6108",
-      "date": "2026-11-13",
-      "announced": 41.02,
-      "calculated": 41.02,
-      "pass": true
-    },
-    {
-      "code": "6108",
-      "date": "2026-11-12",
-      "announced": 32.56,
-      "calculated": 32.56,
-      "pass": true
-    },
-    {
       "code": "6112",
       "date": "2026-11-23",
       "announced": -38.6,
       "calculated": -38.6,
-      "pass": true
-    },
-    {
-      "code": "6141",
-      "date": "2026-11-23",
-      "announced": -37.55,
-      "calculated": -37.55,
-      "pass": true
-    },
-    {
-      "code": "6141",
-      "date": "2026-11-20",
-      "announced": -34.99,
-      "calculated": -34.99,
       "pass": true
     },
     {
@@ -1543,6 +1543,13 @@
       "date": "2026-09-21",
       "announced": 39.02,
       "calculated": 39.02,
+      "pass": true
+    },
+    {
+      "code": "6209",
+      "date": "2026-12-11",
+      "announced": -32.18,
+      "calculated": -32.18,
       "pass": true
     },
     {
@@ -1651,13 +1658,6 @@
       "pass": true
     },
     {
-      "code": "6226",
-      "date": "2026-08-27",
-      "announced": 39.32,
-      "calculated": 39.32,
-      "pass": true
-    },
-    {
       "code": "6269",
       "date": "2026-10-21",
       "announced": 35.61,
@@ -1753,6 +1753,13 @@
       "date": "2026-09-23",
       "announced": 28.18,
       "calculated": 28.18,
+      "pass": true
+    },
+    {
+      "code": "6442",
+      "date": "2026-12-11",
+      "announced": -27.64,
+      "calculated": -27.64,
       "pass": true
     },
     {
@@ -1974,6 +1981,13 @@
     },
     {
       "code": "6715",
+      "date": "2026-12-11",
+      "announced": -30.39,
+      "calculated": -30.39,
+      "pass": true
+    },
+    {
+      "code": "6715",
       "date": "2026-11-24",
       "announced": -26.5,
       "calculated": -26.5,
@@ -2096,13 +2110,6 @@
       "date": "2026-09-01",
       "announced": 25.95,
       "calculated": 25.95,
-      "pass": true
-    },
-    {
-      "code": "6830",
-      "date": "2026-08-27",
-      "announced": 27.05,
-      "calculated": 27.05,
       "pass": true
     },
     {
@@ -2422,6 +2429,13 @@
     },
     {
       "code": "7795",
+      "date": "2026-12-11",
+      "announced": -28.72,
+      "calculated": -28.72,
+      "pass": true
+    },
+    {
+      "code": "7795",
       "date": "2026-11-19",
       "announced": -29.78,
       "calculated": -29.78,
@@ -2478,6 +2492,13 @@
     },
     {
       "code": "8021",
+      "date": "2026-12-11",
+      "announced": -29.04,
+      "calculated": -29.04,
+      "pass": true
+    },
+    {
+      "code": "8021",
       "date": "2026-11-23",
       "announced": -42.26,
       "calculated": -42.26,
@@ -2498,10 +2519,10 @@
       "pass": true
     },
     {
-      "code": "8039",
-      "date": "2026-08-27",
-      "announced": 27.78,
-      "calculated": 27.78,
+      "code": "8046",
+      "date": "2026-12-11",
+      "announced": -33.9,
+      "calculated": -33.9,
       "pass": true
     },
     {
@@ -2523,13 +2544,6 @@
       "date": "2026-10-01",
       "announced": 30.12,
       "calculated": 30.12,
-      "pass": true
-    },
-    {
-      "code": "8103",
-      "date": "2026-08-27",
-      "announced": 32.18,
-      "calculated": 32.18,
       "pass": true
     },
     {
@@ -2619,20 +2633,8 @@
   ],
   "candidates": [
     {
-      "code": "3491",
-      "officialReason": "115年11月30日至115年12月10日等九個營業日已有五次",
-      "reconstructed": {
-        "official": true,
-        "paths": [],
-        "firstStreak": 0,
-        "anyStreak": 0,
-        "tenCount": 5,
-        "thirtyCount": 5
-      }
-    },
-    {
-      "code": "3529",
-      "officialReason": "115年12月09日至115年12月10日連續二次",
+      "code": "1591",
+      "officialReason": "115年12月10日至115年12月11日連續二次",
       "reconstructed": {
         "official": true,
         "paths": [
@@ -2645,8 +2647,8 @@
       }
     },
     {
-      "code": "6690",
-      "officialReason": "115年12月09日至115年12月10日連續二次",
+      "code": "1799",
+      "officialReason": "115年12月10日至115年12月11日連續二次",
       "reconstructed": {
         "official": true,
         "paths": [
@@ -2659,8 +2661,8 @@
       }
     },
     {
-      "code": "7714",
-      "officialReason": "115年12月09日至115年12月10日連續二次",
+      "code": "4174",
+      "officialReason": "115年12月10日至115年12月11日連續二次",
       "reconstructed": {
         "official": true,
         "paths": [
@@ -2669,7 +2671,49 @@
         "firstStreak": 2,
         "anyStreak": 2,
         "tenCount": 3,
-        "thirtyCount": 3
+        "thirtyCount": 4
+      }
+    },
+    {
+      "code": "5490",
+      "officialReason": "115年12月10日至115年12月11日連續二次",
+      "reconstructed": {
+        "official": true,
+        "paths": [
+          "第一款連續三日"
+        ],
+        "firstStreak": 2,
+        "anyStreak": 2,
+        "tenCount": 2,
+        "thirtyCount": 2
+      }
+    },
+    {
+      "code": "6590",
+      "officialReason": "115年12月10日至115年12月11日連續二次",
+      "reconstructed": {
+        "official": true,
+        "paths": [
+          "第一款連續三日"
+        ],
+        "firstStreak": 2,
+        "anyStreak": 2,
+        "tenCount": 2,
+        "thirtyCount": 2
+      }
+    },
+    {
+      "code": "6865",
+      "officialReason": "115年12月10日至115年12月11日連續二次",
+      "reconstructed": {
+        "official": true,
+        "paths": [
+          "第一款連續三日"
+        ],
+        "firstStreak": 2,
+        "anyStreak": 2,
+        "tenCount": 2,
+        "thirtyCount": 2
       }
     }
   ]
