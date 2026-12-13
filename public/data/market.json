@@ -18,7 +18,7 @@
     "2026-12-22",
     "2026-12-23"
   ],
-  "generatedAt": "2026-12-13T11:21:14.462938+00:00",
+  "generatedAt": "2026-12-13T22:09:10.207937+00:00",
   "calendarVerified": true,
   "classificationVerified": true,
   "corporateActionsAvailable": true,
@@ -298871,7 +298871,18 @@
       ],
       "noticeHistoryComplete": true,
       "candidateReason": null,
-      "dispositions": [],
+      "dispositions": [
+        {
+          "code": "3051",
+          "name": "力特",
+          "announced": "2026-12-11",
+          "start": "2026-12-14",
+          "end": "2026-12-18",
+          "condition": "連續三次",
+          "measure": "第一次處置",
+          "content": "１處置原因：該有價證券之交易，連續三個營業日達本公司「公布注意交易資訊」標準。\n２處置期間：自民國一百十五年十二月十四日起至一百十五年十二月十八日﹝五個營業日，如遇：ａ有價證券最後交易日在處置期間，僅處置至最後交易日，ｂ有價證券停止買賣、全日暫停交易則順延執行，ｃ開休市日變動則調整處置迄日〕。\n３處置措施：\nａ以人工管制之撮合終端機執行撮合作業（約每二分鐘撮合一次）。\nｂ投資人每日委託買賣該有價證券數量單筆達十交易單位或多筆累積達三十交易單位以上時，應就其當日已委託之買賣，向該投資人收取全部之買進價金或賣出證券。\nｃ信用交易部分，應收足融資自備款或融券保證金。有關信用交易了結部分，則依相關規定辦理。"
+        }
+      ],
       "hasStockFutures": false,
       "hasWarrants": null,
       "hasConvertibleBonds": null,
@@ -1133919,1780 +1133930,1646 @@
       "condition": "連續3個營業日",
       "measure": "櫃買中心正式處置",
       "content": "* 公布日期：115/12/11* 證券代號：3529* 證券名稱：力旺電子股份有限公司* 處置原因：連續3個營業日達本中心「公布注意交易資訊」標準，且最近30個營業日內曾發布處置。* 處置起訖期間：自115年12月14日起5個營業日(115年12月14日至115年12月18日)，如遇：(1)有價證券最後交易日在處置期間，僅處置至其最後交易日；(2)休市、有價證券停止買賣、全日暫停交易，則順延執行。* 處置措施：(1)以人工管制之撮合終端機執行撮合作業(約每2分鐘撮合一次)；(2)證券商應就投資人每日已委託買賣該有價證券，向該投資人收取全部之買進價金或賣出證券；(3)信用交易部分，則收足融資自備款或融券保證金。但信用交易了結及違約專戶委託買賣該有價證券時，不在此限。"
+    },
+    {
+      "code": "3051",
+      "name": "力特",
+      "announced": "2026-12-11",
+      "start": "2026-12-14",
+      "end": "2026-12-18",
+      "condition": "連續三次",
+      "measure": "第一次處置",
+      "content": "１處置原因：該有價證券之交易，連續三個營業日達本公司「公布注意交易資訊」標準。\n２處置期間：自民國一百十五年十二月十四日起至一百十五年十二月十八日﹝五個營業日，如遇：ａ有價證券最後交易日在處置期間，僅處置至最後交易日，ｂ有價證券停止買賣、全日暫停交易則順延執行，ｃ開休市日變動則調整處置迄日〕。\n３處置措施：\nａ以人工管制之撮合終端機執行撮合作業（約每二分鐘撮合一次）。\nｂ投資人每日委託買賣該有價證券數量單筆達十交易單位或多筆累積達三十交易單位以上時，應就其當日已委託之買賣，向該投資人收取全部之買進價金或賣出證券。\nｃ信用交易部分，應收足融資自備款或融券保證金。有關信用交易了結部分，則依相關規定辦理。"
     }
   ],
   "sources": [
     {
       "url": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL",
-      "observedAt": "2026-12-13T11:13:26.504511+00:00"
+      "observedAt": "2026-12-13T22:01:52.599766+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_quotes",
-      "observedAt": "2026-12-13T11:13:30.852597+00:00"
+      "observedAt": "2026-12-13T22:01:56.546084+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211",
-      "observedAt": "2026-12-13T11:13:33.359784+00:00"
+      "observedAt": "2026-12-13T22:01:58.840109+00:00"
     },
     {
       "url": "https://openapi.twse.com.tw/v1/announcement/notetrans",
-      "observedAt": "2026-12-13T11:13:34.019662+00:00"
+      "observedAt": "2026-12-13T22:01:59.495975+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/announcement/punish?response=json&startDate=20260830&endDate=20261213",
-      "observedAt": "2026-12-13T11:13:35.771772+00:00"
+      "url": "https://www.twse.com.tw/announcement/punish?response=json&startDate=20260831&endDate=20261214",
+      "observedAt": "2026-12-13T22:02:00.794255+00:00"
     },
     {
       "url": "https://openapi.twse.com.tw/v1/exchangeReport/BWIBBU_ALL",
-      "observedAt": "2026-12-13T11:13:37.294900+00:00"
+      "observedAt": "2026-12-13T22:02:01.895048+00:00"
     },
     {
       "url": "https://openapi.twse.com.tw/v1/exchangeReport/MI_MARGN",
-      "observedAt": "2026-12-13T11:13:38.574589+00:00"
+      "observedAt": "2026-12-13T22:02:03.420760+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/BWIBBU_d?date=20261211&selectType=ALL&response=json",
-      "observedAt": "2026-12-13T11:13:39.789533+00:00"
+      "observedAt": "2026-12-13T22:02:04.696209+00:00"
     },
     {
       "url": "https://mopsfin.twse.com.tw/opendata/t187ap03_L.csv",
-      "observedAt": "2026-12-13T11:13:41.310750+00:00"
+      "observedAt": "2026-12-13T22:02:07.975626+00:00"
     },
     {
       "url": "https://mopsfin.twse.com.tw/opendata/t187ap03_O.csv",
-      "observedAt": "2026-12-13T11:13:42.506048+00:00"
+      "observedAt": "2026-12-13T22:02:09.453721+00:00"
     },
     {
       "url": "https://openapi.taifex.com.tw/v1/SSFLists",
-      "observedAt": "2026-12-13T11:13:44.980369+00:00"
+      "observedAt": "2026-12-13T22:02:10.530378+00:00"
     },
     {
       "url": "https://openapi.twse.com.tw/v1/holidaySchedule/holidaySchedule",
-      "observedAt": "2026-12-13T11:13:45.653613+00:00"
+      "observedAt": "2026-12-13T22:02:11.200164+00:00"
     },
     {
       "url": "https://openapi.twse.com.tw/v1/exchangeReport/TWT48U_ALL",
-      "observedAt": "2026-12-13T11:13:46.865477+00:00"
+      "observedAt": "2026-12-13T22:02:12.066476+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information",
-      "observedAt": "2026-12-13T11:13:47.115903+00:00"
+      "observedAt": "2026-12-13T22:02:12.360619+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_note",
-      "observedAt": "2026-12-13T11:13:48.106858+00:00"
+      "observedAt": "2026-12-13T22:02:13.285009+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information",
-      "observedAt": "2026-12-13T11:13:50.292429+00:00"
+      "observedAt": "2026-12-13T22:02:14.926138+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_peratio_analysis",
-      "observedAt": "2026-12-13T11:13:51.376397+00:00"
+      "observedAt": "2026-12-13T22:02:15.709908+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/web/stock/margin_trading/margin_balance/margin_bal_result.php?l=zh-tw&o=json&d=115%2F12%2F11",
-      "observedAt": "2026-12-13T11:13:52.065557+00:00"
+      "observedAt": "2026-12-13T22:02:21.705806+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/web/stock/aftertrading/peratio_analysis/pera_result.php?l=zh-tw&o=json&d=115%2F12%2F11&s=0%2Casc",
-      "observedAt": "2026-12-13T11:13:52.744524+00:00"
+      "observedAt": "2026-12-13T22:02:22.124374+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:13:55.341611+00:00"
-    },
-    {
-      "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=1213",
-      "observedAt": "2026-12-13T11:13:57.370989+00:00"
+      "observedAt": "2026-12-13T22:02:24.969785+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=1303",
-      "observedAt": "2026-12-13T11:13:58.361465+00:00"
+      "observedAt": "2026-12-13T22:02:26.611068+00:00"
+    },
+    {
+      "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=1213",
+      "observedAt": "2026-12-13T22:02:27.926224+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=1416",
-      "observedAt": "2026-12-13T11:13:59.418784+00:00"
+      "observedAt": "2026-12-13T22:02:28.891288+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=1528",
-      "observedAt": "2026-12-13T11:14:00.246536+00:00"
+      "observedAt": "2026-12-13T22:02:29.889248+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=1560",
-      "observedAt": "2026-12-13T11:14:01.407806+00:00"
+      "observedAt": "2026-12-13T22:02:30.643865+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=1623",
-      "observedAt": "2026-12-13T11:14:02.062119+00:00"
+      "observedAt": "2026-12-13T22:02:31.785442+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=1795",
-      "observedAt": "2026-12-13T11:14:03.778393+00:00"
+      "observedAt": "2026-12-13T22:02:32.635018+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=1802",
-      "observedAt": "2026-12-13T11:14:04.188335+00:00"
+      "observedAt": "2026-12-13T22:02:33.509086+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=1808",
-      "observedAt": "2026-12-13T11:14:05.160184+00:00"
+      "observedAt": "2026-12-13T22:02:34.785269+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=1809",
-      "observedAt": "2026-12-13T11:14:06.122572+00:00"
+      "observedAt": "2026-12-13T22:02:35.911600+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=2033",
-      "observedAt": "2026-12-13T11:14:07.154707+00:00"
+      "observedAt": "2026-12-13T22:02:36.553324+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=2059",
-      "observedAt": "2026-12-13T11:14:08.034443+00:00"
+      "observedAt": "2026-12-13T22:02:37.736413+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=2243",
-      "observedAt": "2026-12-13T11:14:09.430468+00:00"
+      "observedAt": "2026-12-13T22:02:38.592315+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=2254",
-      "observedAt": "2026-12-13T11:14:09.880804+00:00"
+      "observedAt": "2026-12-13T22:02:39.588731+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=2305",
-      "observedAt": "2026-12-13T11:14:11.172934+00:00"
+      "observedAt": "2026-12-13T22:02:40.850707+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=2313",
-      "observedAt": "2026-12-13T11:14:11.838393+00:00"
+      "observedAt": "2026-12-13T22:02:41.594689+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=2314",
-      "observedAt": "2026-12-13T11:14:13.350530+00:00"
+      "observedAt": "2026-12-13T22:02:42.671090+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=2340",
-      "observedAt": "2026-12-13T11:14:14.220699+00:00"
+      "observedAt": "2026-12-13T22:02:43.523767+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=2355",
-      "observedAt": "2026-12-13T11:14:15.276907+00:00"
+      "observedAt": "2026-12-13T22:02:44.648965+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=2360",
-      "observedAt": "2026-12-13T11:14:16.018459+00:00"
+      "observedAt": "2026-12-13T22:02:45.576256+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=2367",
-      "observedAt": "2026-12-13T11:14:16.921728+00:00"
+      "observedAt": "2026-12-13T22:02:46.464819+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=2368",
-      "observedAt": "2026-12-13T11:14:17.852540+00:00"
+      "observedAt": "2026-12-13T22:02:47.733747+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=2374",
-      "observedAt": "2026-12-13T11:14:18.945975+00:00"
+      "observedAt": "2026-12-13T22:02:48.441649+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=2383",
-      "observedAt": "2026-12-13T11:14:20.293750+00:00"
+      "observedAt": "2026-12-13T22:02:49.491827+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=2413",
-      "observedAt": "2026-12-13T11:14:20.922292+00:00"
+      "observedAt": "2026-12-13T22:02:50.461560+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=2426",
-      "observedAt": "2026-12-13T11:14:22.282763+00:00"
+      "observedAt": "2026-12-13T22:02:51.418278+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=2455",
-      "observedAt": "2026-12-13T11:14:23.121458+00:00"
+      "observedAt": "2026-12-13T22:02:52.438067+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=2464",
-      "observedAt": "2026-12-13T11:14:23.857501+00:00"
+      "observedAt": "2026-12-13T22:02:53.555470+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=2465",
-      "observedAt": "2026-12-13T11:14:24.839781+00:00"
+      "observedAt": "2026-12-13T22:02:54.714461+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=2466",
-      "observedAt": "2026-12-13T11:14:25.995799+00:00"
+      "observedAt": "2026-12-13T22:02:56.046364+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=2467",
-      "observedAt": "2026-12-13T11:14:26.913279+00:00"
+      "observedAt": "2026-12-13T22:02:56.688503+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=2471",
-      "observedAt": "2026-12-13T11:14:28.097907+00:00"
+      "observedAt": "2026-12-13T22:02:57.962969+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=2485",
-      "observedAt": "2026-12-13T11:14:29.116158+00:00"
+      "observedAt": "2026-12-13T22:02:58.542053+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=2486",
-      "observedAt": "2026-12-13T11:14:30.385612+00:00"
+      "observedAt": "2026-12-13T22:02:59.864102+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=2492",
-      "observedAt": "2026-12-13T11:14:31.121192+00:00"
+      "observedAt": "2026-12-13T22:03:00.764795+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=2923",
-      "observedAt": "2026-12-13T11:14:32.138983+00:00"
+      "observedAt": "2026-12-13T22:03:01.771363+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=3017",
-      "observedAt": "2026-12-13T11:14:33.190339+00:00"
+      "observedAt": "2026-12-13T22:03:02.420783+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=3026",
-      "observedAt": "2026-12-13T11:14:34.298378+00:00"
+      "observedAt": "2026-12-13T22:03:03.543334+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=3051",
-      "observedAt": "2026-12-13T11:14:34.937168+00:00"
+      "observedAt": "2026-12-13T22:03:04.559932+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=3167",
-      "observedAt": "2026-12-13T11:14:36.018143+00:00"
+      "observedAt": "2026-12-13T22:03:05.964129+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=3189",
-      "observedAt": "2026-12-13T11:14:37.003020+00:00"
+      "observedAt": "2026-12-13T22:03:06.678223+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=3321",
-      "observedAt": "2026-12-13T11:14:38.324111+00:00"
+      "observedAt": "2026-12-13T22:03:07.695259+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=3376",
-      "observedAt": "2026-12-13T11:14:39.243890+00:00"
+      "observedAt": "2026-12-13T22:03:08.560550+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=3406",
-      "observedAt": "2026-12-13T11:14:39.977264+00:00"
+      "observedAt": "2026-12-13T22:03:10.809097+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=3443",
-      "observedAt": "2026-12-13T11:14:41.092289+00:00"
+      "observedAt": "2026-12-13T22:03:10.823027+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=3450",
-      "observedAt": "2026-12-13T11:14:42.211273+00:00"
+      "observedAt": "2026-12-13T22:03:11.680316+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=3504",
-      "observedAt": "2026-12-13T11:14:43.277091+00:00"
+      "observedAt": "2026-12-13T22:03:12.581818+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=3518",
-      "observedAt": "2026-12-13T11:14:43.951330+00:00"
+      "observedAt": "2026-12-13T22:03:13.486768+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=3532",
-      "observedAt": "2026-12-13T11:14:44.938364+00:00"
+      "observedAt": "2026-12-13T22:03:14.548294+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=3593",
-      "observedAt": "2026-12-13T11:14:46.589222+00:00"
+      "observedAt": "2026-12-13T22:03:15.496937+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=3605",
-      "observedAt": "2026-12-13T11:14:46.937049+00:00"
+      "observedAt": "2026-12-13T22:03:16.666428+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=3653",
-      "observedAt": "2026-12-13T11:14:48.015688+00:00"
+      "observedAt": "2026-12-13T22:03:17.426027+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=3661",
-      "observedAt": "2026-12-13T11:14:48.837855+00:00"
+      "observedAt": "2026-12-13T22:03:18.631510+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=3665",
-      "observedAt": "2026-12-13T11:14:49.963460+00:00"
+      "observedAt": "2026-12-13T22:03:19.746225+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=3701",
-      "observedAt": "2026-12-13T11:14:51.112056+00:00"
+      "observedAt": "2026-12-13T22:03:20.848124+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=3715",
-      "observedAt": "2026-12-13T11:14:52.095233+00:00"
+      "observedAt": "2026-12-13T22:03:21.819364+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=4526",
-      "observedAt": "2026-12-13T11:14:53.437176+00:00"
+      "observedAt": "2026-12-13T22:03:22.620466+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=4562",
-      "observedAt": "2026-12-13T11:14:53.972339+00:00"
+      "observedAt": "2026-12-13T22:03:23.772509+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=4566",
-      "observedAt": "2026-12-13T11:14:54.943022+00:00"
+      "observedAt": "2026-12-13T22:03:24.517889+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=4576",
-      "observedAt": "2026-12-13T11:14:56.169656+00:00"
+      "observedAt": "2026-12-13T22:03:25.664227+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=4720",
-      "observedAt": "2026-12-13T11:14:56.944018+00:00"
+      "observedAt": "2026-12-13T22:03:26.796250+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=4722",
-      "observedAt": "2026-12-13T11:14:57.947005+00:00"
+      "observedAt": "2026-12-13T22:03:27.687566+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=4916",
-      "observedAt": "2026-12-13T11:14:59.042661+00:00"
+      "observedAt": "2026-12-13T22:03:28.473151+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=4919",
-      "observedAt": "2026-12-13T11:14:59.847563+00:00"
+      "observedAt": "2026-12-13T22:03:29.802562+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=4927",
-      "observedAt": "2026-12-13T11:15:01.106935+00:00"
+      "observedAt": "2026-12-13T22:03:30.430759+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=4960",
-      "observedAt": "2026-12-13T11:15:02.010078+00:00"
+      "observedAt": "2026-12-13T22:03:31.502582+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=4977",
-      "observedAt": "2026-12-13T11:15:03.060299+00:00"
+      "observedAt": "2026-12-13T22:03:32.758317+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=4989",
-      "observedAt": "2026-12-13T11:15:03.944652+00:00"
+      "observedAt": "2026-12-13T22:03:33.455882+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=5284",
-      "observedAt": "2026-12-13T11:15:05.251096+00:00"
+      "observedAt": "2026-12-13T22:03:34.681712+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=6112",
-      "observedAt": "2026-12-13T11:15:06.169901+00:00"
+      "observedAt": "2026-12-13T22:03:35.768140+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=6152",
-      "observedAt": "2026-12-13T11:15:06.939751+00:00"
+      "observedAt": "2026-12-13T22:03:36.750977+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=6209",
-      "observedAt": "2026-12-13T11:15:07.992296+00:00"
+      "observedAt": "2026-12-13T22:03:37.727032+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=6213",
-      "observedAt": "2026-12-13T11:15:08.868162+00:00"
+      "observedAt": "2026-12-13T22:03:38.449794+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=6225",
-      "observedAt": "2026-12-13T11:15:09.955978+00:00"
+      "observedAt": "2026-12-13T22:03:39.556744+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=6272",
-      "observedAt": "2026-12-13T11:15:11.021817+00:00"
+      "observedAt": "2026-12-13T22:03:40.710661+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=6278",
-      "observedAt": "2026-12-13T11:15:11.997530+00:00"
+      "observedAt": "2026-12-13T22:03:41.525063+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=6415",
-      "observedAt": "2026-12-13T11:15:12.853893+00:00"
+      "observedAt": "2026-12-13T22:03:43.065628+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=6426",
-      "observedAt": "2026-12-13T11:15:13.838302+00:00"
+      "observedAt": "2026-12-13T22:03:43.437055+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=6442",
-      "observedAt": "2026-12-13T11:15:14.868169+00:00"
+      "observedAt": "2026-12-13T22:03:44.597261+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=6451",
-      "observedAt": "2026-12-13T11:15:15.951779+00:00"
+      "observedAt": "2026-12-13T22:03:45.988652+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=6456",
-      "observedAt": "2026-12-13T11:15:16.944136+00:00"
+      "observedAt": "2026-12-13T22:03:46.522651+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=6472",
-      "observedAt": "2026-12-13T11:15:18.116331+00:00"
+      "observedAt": "2026-12-13T22:03:47.571201+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=6515",
-      "observedAt": "2026-12-13T11:15:18.920788+00:00"
+      "observedAt": "2026-12-13T22:03:48.590661+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=6533",
-      "observedAt": "2026-12-13T11:15:20.070565+00:00"
+      "observedAt": "2026-12-13T22:03:49.828743+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=6672",
-      "observedAt": "2026-12-13T11:15:20.938560+00:00"
+      "observedAt": "2026-12-13T22:03:50.468377+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=6689",
-      "observedAt": "2026-12-13T11:15:21.873550+00:00"
+      "observedAt": "2026-12-13T22:03:51.648445+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=6706",
-      "observedAt": "2026-12-13T11:15:23.236297+00:00"
+      "observedAt": "2026-12-13T22:03:52.560821+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=6715",
-      "observedAt": "2026-12-13T11:15:23.939632+00:00"
+      "observedAt": "2026-12-13T22:03:53.433946+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=6830",
-      "observedAt": "2026-12-13T11:15:24.990196+00:00"
+      "observedAt": "2026-12-13T22:03:54.844296+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=6873",
-      "observedAt": "2026-12-13T11:15:26.272424+00:00"
+      "observedAt": "2026-12-13T22:03:55.425297+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=6887",
-      "observedAt": "2026-12-13T11:15:27.013345+00:00"
+      "observedAt": "2026-12-13T22:03:56.901748+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=6902",
-      "observedAt": "2026-12-13T11:15:28.100148+00:00"
+      "observedAt": "2026-12-13T22:03:57.772465+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=6908",
-      "observedAt": "2026-12-13T11:15:28.826021+00:00"
+      "observedAt": "2026-12-13T22:03:58.469315+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=6933",
-      "observedAt": "2026-12-13T11:15:29.926295+00:00"
+      "observedAt": "2026-12-13T22:03:59.791082+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=6949",
-      "observedAt": "2026-12-13T11:15:30.835502+00:00"
+      "observedAt": "2026-12-13T22:04:00.651503+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=6957",
-      "observedAt": "2026-12-13T11:15:32.000532+00:00"
+      "observedAt": "2026-12-13T22:04:01.511669+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=6994",
-      "observedAt": "2026-12-13T11:15:33.239501+00:00"
+      "observedAt": "2026-12-13T22:04:02.573831+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=7610",
-      "observedAt": "2026-12-13T11:15:34.207646+00:00"
+      "observedAt": "2026-12-13T22:04:03.602645+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=7689",
-      "observedAt": "2026-12-13T11:15:35.158025+00:00"
+      "observedAt": "2026-12-13T22:04:04.487104+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=7730",
-      "observedAt": "2026-12-13T11:15:36.528169+00:00"
+      "observedAt": "2026-12-13T22:04:05.549321+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=7740",
-      "observedAt": "2026-12-13T11:15:37.179530+00:00"
+      "observedAt": "2026-12-13T22:04:06.725639+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=7750",
-      "observedAt": "2026-12-13T11:15:38.128878+00:00"
+      "observedAt": "2026-12-13T22:04:07.621179+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=7765",
-      "observedAt": "2026-12-13T11:15:39.033026+00:00"
+      "observedAt": "2026-12-13T22:04:08.428558+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=7769",
-      "observedAt": "2026-12-13T11:15:40.120058+00:00"
+      "observedAt": "2026-12-13T22:04:09.734623+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=7788",
-      "observedAt": "2026-12-13T11:15:40.969703+00:00"
+      "observedAt": "2026-12-13T22:04:10.790193+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=7795",
-      "observedAt": "2026-12-13T11:15:41.993448+00:00"
+      "observedAt": "2026-12-13T22:04:11.603671+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=7823",
-      "observedAt": "2026-12-13T11:15:42.844347+00:00"
+      "observedAt": "2026-12-13T22:04:12.537261+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=7827",
-      "observedAt": "2026-12-13T11:15:44.018937+00:00"
+      "observedAt": "2026-12-13T22:04:13.484118+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=8021",
-      "observedAt": "2026-12-13T11:15:45.420706+00:00"
+      "observedAt": "2026-12-13T22:04:14.755733+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=8039",
-      "observedAt": "2026-12-13T11:15:45.847301+00:00"
+      "observedAt": "2026-12-13T22:04:15.707124+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=8046",
-      "observedAt": "2026-12-13T11:15:47.025476+00:00"
+      "observedAt": "2026-12-13T22:04:16.481458+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=8466",
-      "observedAt": "2026-12-13T11:15:48.170915+00:00"
+      "observedAt": "2026-12-13T22:04:17.509917+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=8996",
-      "observedAt": "2026-12-13T11:15:49.493699+00:00"
+      "observedAt": "2026-12-13T22:04:18.639647+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=9103",
-      "observedAt": "2026-12-13T11:15:50.617489+00:00"
+      "observedAt": "2026-12-13T22:04:19.420146+00:00"
     },
     {
       "url": "https://www.twse.com.tw/announcement/notice?response=json&startDate=20260828&endDate=20261211&stockNo=9110",
-      "observedAt": "2026-12-13T11:15:51.706255+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=1815&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:15:56.646580+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3073&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:15:57.074163+00:00"
+      "observedAt": "2026-12-13T22:04:20.811760+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=1569&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:15:58.969004+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=1799&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:15:59.084364+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=2221&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:15:59.746846+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3162&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:00.995252+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3131&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:01.648303+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3163&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:02.669728+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3221&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:02.986813+00:00"
+      "observedAt": "2026-12-13T22:04:22.145226+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=1591&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:03.190598+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3105&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:04.104252+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3234&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:04.777576+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3259&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:05.000613+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3285&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:06.095235+00:00"
+      "observedAt": "2026-12-13T22:04:25.221119+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3081&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:06.411004+00:00"
+      "observedAt": "2026-12-13T22:04:26.152040+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3354&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:08.988316+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=2221&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:04:26.197362+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3362&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:09.964212+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=1815&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:04:26.235695+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3287&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:11.267451+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=1799&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:04:26.314069+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3363&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:12.722240+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3073&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:04:27.130961+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3374&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:12.766144+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3131&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:04:30.493470+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3491&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:16.549295+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3162&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:04:30.549193+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3163&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:04:31.077844+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3105&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:04:31.565136+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3221&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:04:32.171952+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3234&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:04:33.148061+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3259&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:04:35.039437+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3324&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:16.567441+00:00"
+      "observedAt": "2026-12-13T22:04:38.350544+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3455&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:16.686681+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3354&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:04:38.637159+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3558&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:19.004584+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3362&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:04:39.087300+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3529&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:19.059579+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3287&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:04:39.637652+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3498&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:19.876178+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3363&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:04:40.108785+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3374&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:04:41.152769+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3379&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:20.011798+00:00"
+      "observedAt": "2026-12-13T22:04:43.834333+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3441&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:21.848601+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3455&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:04:44.098439+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3685&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:22.566826+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3491&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:04:45.085235+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3672&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:22.831915+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3498&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:04:46.062429+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3691&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:22.963553+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3529&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:04:47.108020+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3285&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:04:47.143761+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3558&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:04:49.243396+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3581&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:23.340493+00:00"
+      "observedAt": "2026-12-13T22:04:49.687202+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3691&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:04:52.084687+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3685&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:04:53.083151+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3693&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:24.191623+00:00"
+      "observedAt": "2026-12-13T22:04:53.104034+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=4174&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:25.616756+00:00"
+      "observedAt": "2026-12-13T22:04:54.270688+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=4533&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:27.051826+00:00"
+      "observedAt": "2026-12-13T22:04:55.075618+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3672&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:04:56.775668+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=4542&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:27.967920+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=4556&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:28.982350+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=4568&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:30.589904+00:00"
+      "observedAt": "2026-12-13T22:04:57.078438+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=4534&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:30.828359+00:00"
+      "observedAt": "2026-12-13T22:04:57.679624+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=4556&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:04:58.111556+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=4568&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:04:59.113608+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=4577&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:30.969824+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=4741&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:33.053134+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=4747&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:33.964987+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=4909&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:34.991930+00:00"
+      "observedAt": "2026-12-13T22:05:00.113677+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=4716&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:35.814617+00:00"
+      "observedAt": "2026-12-13T22:05:01.128621+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=4979&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:36.021251+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=4747&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:06.485615+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=4741&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:07.520368+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=4991&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:36.956876+00:00"
+      "observedAt": "2026-12-13T22:05:07.595813+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=5013&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:37.965981+00:00"
+      "observedAt": "2026-12-13T22:05:07.701403+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=4909&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:08.251711+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=5202&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:39.790430+00:00"
+      "observedAt": "2026-12-13T22:05:08.539715+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=3441&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:09.126146+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=5205&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:39.964537+00:00"
+      "observedAt": "2026-12-13T22:05:10.094039+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=4979&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:10.261190+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=5230&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:40.960790+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=5274&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:42.776788+00:00"
+      "observedAt": "2026-12-13T22:05:11.082762+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=5301&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:43.768834+00:00"
+      "observedAt": "2026-12-13T22:05:13.087795+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=5274&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:13.535991+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=5432&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:44.582105+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=5457&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:45.372425+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=5475&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:46.980292+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=5490&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:49.845549+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6148&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:50.531931+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6150&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:50.973469+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6140&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:51.069857+00:00"
+      "observedAt": "2026-12-13T22:05:14.061030+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=5464&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:52.532593+00:00"
+      "observedAt": "2026-12-13T22:05:16.607459+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6173&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:54.060339+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=5475&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:17.072034+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6190&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:54.969934+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=5490&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:18.095569+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6217&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:55.570768+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6140&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:19.058590+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6221&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:55.965047+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6150&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:21.082799+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=5457&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:21.951324+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6187&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:57.350354+00:00"
+      "observedAt": "2026-12-13T22:05:23.074990+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6233&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:57.968448+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6173&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:23.211900+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6148&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:23.476084+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6190&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:24.080307+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6217&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:25.091524+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6221&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:26.126273+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6223&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:58.600059+00:00"
+      "observedAt": "2026-12-13T22:05:27.620089+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6233&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:28.093110+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6234&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:59.801195+00:00"
+      "observedAt": "2026-12-13T22:05:29.124230+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6245&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:16:59.966957+00:00"
+      "observedAt": "2026-12-13T22:05:30.733371+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6274&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:00.962900+00:00"
+      "observedAt": "2026-12-13T22:05:31.054555+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6418&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:01.964215+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6425&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:02.976191+00:00"
+      "observedAt": "2026-12-13T22:05:32.253591+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6488&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:04.549996+00:00"
+      "observedAt": "2026-12-13T22:05:34.635828+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6510&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:04.964340+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6425&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:35.927261+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6535&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:06.577130+00:00"
+      "observedAt": "2026-12-13T22:05:36.120899+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6510&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:37.001439+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6588&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:07.965610+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6590&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:09.051695+00:00"
+      "observedAt": "2026-12-13T22:05:38.059446+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6538&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:10.372487+00:00"
+      "observedAt": "2026-12-13T22:05:40.412164+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6590&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:40.677545+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6617&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:11.643522+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6620&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:12.785659+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6690&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:12.967932+00:00"
+      "observedAt": "2026-12-13T22:05:41.062310+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6609&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:13.256241+00:00"
+      "observedAt": "2026-12-13T22:05:41.708206+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6620&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:42.120121+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6690&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:43.100029+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6693&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:13.993240+00:00"
+      "observedAt": "2026-12-13T22:05:44.101547+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6697&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:14.980712+00:00"
+      "observedAt": "2026-12-13T22:05:45.103045+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6708&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:16.758162+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6727&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:16.981684+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6870&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:20.733919+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6865&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:20.818227+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=7584&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:22.794606+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=7709&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:26.943429+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=7856&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:27.556941+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6925&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:27.590713+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=8027&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:27.971726+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=7704&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:28.384599+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=8042&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:28.980273+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=8043&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:29.984756+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=8099&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:31.959809+00:00"
+      "observedAt": "2026-12-13T22:05:46.839503+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6751&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:32.347452+00:00"
+      "observedAt": "2026-12-13T22:05:48.085829+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=8089&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:32.785254+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6727&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:48.866132+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=8111&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:32.953901+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6865&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:49.639123+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6870&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:51.058204+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=7584&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:52.424756+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=7709&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:54.117977+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=6925&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:54.861276+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=7714&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:33.291821+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=8155&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:35.728858+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=8234&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:35.732261+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=8272&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:35.973187+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=8289&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:36.970107+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=8291&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:37.987889+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=8358&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:39.844001+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=8472&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:39.981667+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=8932&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:40.971991+00:00"
+      "observedAt": "2026-12-13T22:05:55.113782+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=7717&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
-      "observedAt": "2026-12-13T11:17:45.121546+00:00"
+      "observedAt": "2026-12-13T22:05:56.263595+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=1303",
-      "observedAt": "2026-12-13T11:17:45.962477+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=7856&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:57.985365+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=1213",
-      "observedAt": "2026-12-13T11:17:47.221483+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=8027&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:58.121978+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=1528",
-      "observedAt": "2026-12-13T11:17:47.931303+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=8042&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:05:59.129327+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=1623",
-      "observedAt": "2026-12-13T11:17:48.935788+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=8043&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:06:00.081127+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=1808",
-      "observedAt": "2026-12-13T11:17:50.093780+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=8089&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:06:01.704556+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261101&stockNo=1213",
-      "observedAt": "2026-12-13T11:17:50.940813+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=7704&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:06:01.818192+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=2033",
-      "observedAt": "2026-12-13T11:17:51.939134+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=8099&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:06:03.652189+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261101&stockNo=1623",
-      "observedAt": "2026-12-13T11:17:52.937776+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=8155&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:06:04.122628+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261101&stockNo=1808",
-      "observedAt": "2026-12-13T11:17:53.810607+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=8111&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:06:04.675774+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261001&stockNo=1213",
-      "observedAt": "2026-12-13T11:17:55.340690+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=8234&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:06:05.072198+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=2243",
-      "observedAt": "2026-12-13T11:17:56.349259+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=8272&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:06:06.111336+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261001&stockNo=1623",
-      "observedAt": "2026-12-13T11:17:56.860883+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=8289&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:06:07.878680+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261001&stockNo=1808",
-      "observedAt": "2026-12-13T11:17:58.446464+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=8291&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:06:08.103535+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20260901&stockNo=1213",
-      "observedAt": "2026-12-13T11:17:58.925184+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=8358&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:06:09.571371+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=2313",
-      "observedAt": "2026-12-13T11:17:59.809606+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=8472&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:06:10.126442+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20260901&stockNo=1623",
-      "observedAt": "2026-12-13T11:18:00.831385+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/attention?cate=&code=8932&endDate=115%2F12%2F11&order=date&response=json&startDate=115%2F08%2F28&type=code",
+      "observedAt": "2026-12-13T22:06:11.101741+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20260901&stockNo=1808",
-      "observedAt": "2026-12-13T11:18:01.818638+00:00"
+      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=1560",
+      "observedAt": "2026-12-13T22:06:12.069061+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20260801&stockNo=1213",
-      "observedAt": "2026-12-13T11:18:02.777250+00:00"
+      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=1795",
+      "observedAt": "2026-12-13T22:06:13.030008+00:00"
+    },
+    {
+      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=2305",
+      "observedAt": "2026-12-13T22:06:13.766575+00:00"
+    },
+    {
+      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=2340",
+      "observedAt": "2026-12-13T22:06:14.763312+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=2355",
-      "observedAt": "2026-12-13T11:18:03.770265+00:00"
-    },
-    {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20260801&stockNo=1623",
-      "observedAt": "2026-12-13T11:18:04.812060+00:00"
-    },
-    {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20260801&stockNo=1808",
-      "observedAt": "2026-12-13T11:18:05.800078+00:00"
+      "observedAt": "2026-12-13T22:06:15.763611+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=2360",
-      "observedAt": "2026-12-13T11:18:06.799741+00:00"
+      "observedAt": "2026-12-13T22:06:16.763571+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=2368",
-      "observedAt": "2026-12-13T11:18:07.633876+00:00"
+      "observedAt": "2026-12-13T22:06:17.798566+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=2374",
-      "observedAt": "2026-12-13T11:18:08.755204+00:00"
+      "observedAt": "2026-12-13T22:06:18.749340+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=2383",
-      "observedAt": "2026-12-13T11:18:09.760390+00:00"
+      "observedAt": "2026-12-13T22:06:19.772205+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=2413",
-      "observedAt": "2026-12-13T11:18:10.760918+00:00"
+      "observedAt": "2026-12-13T22:06:20.738289+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=2464",
-      "observedAt": "2026-12-13T11:18:11.759845+00:00"
+      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=2455",
+      "observedAt": "2026-12-13T22:06:21.782705+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261101&stockNo=2374",
-      "observedAt": "2026-12-13T11:18:12.774492+00:00"
+      "observedAt": "2026-12-13T22:06:22.764153+00:00"
+    },
+    {
+      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=2464",
+      "observedAt": "2026-12-13T22:06:23.763359+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=2465",
-      "observedAt": "2026-12-13T11:18:14.128531+00:00"
+      "observedAt": "2026-12-13T22:06:24.609486+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=2485",
-      "observedAt": "2026-12-13T11:18:14.633668+00:00"
-    },
-    {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=2923",
-      "observedAt": "2026-12-13T11:18:15.816191+00:00"
+      "observedAt": "2026-12-13T22:06:25.817682+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261001&stockNo=2374",
-      "observedAt": "2026-12-13T11:18:17.540952+00:00"
+      "observedAt": "2026-12-13T22:06:26.753988+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=3017",
-      "observedAt": "2026-12-13T11:18:17.793425+00:00"
-    },
-    {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261101&stockNo=2485",
-      "observedAt": "2026-12-13T11:18:18.926198+00:00"
+      "observedAt": "2026-12-13T22:06:27.611176+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=3026",
-      "observedAt": "2026-12-13T11:18:19.761810+00:00"
+      "observedAt": "2026-12-13T22:06:28.609556+00:00"
+    },
+    {
+      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261101&stockNo=2485",
+      "observedAt": "2026-12-13T22:06:29.840365+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20260901&stockNo=2374",
-      "observedAt": "2026-12-13T11:18:20.977797+00:00"
+      "observedAt": "2026-12-13T22:06:30.745177+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=3051",
-      "observedAt": "2026-12-13T11:18:21.967359+00:00"
-    },
-    {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261001&stockNo=2485",
-      "observedAt": "2026-12-13T11:18:23.164236+00:00"
+      "observedAt": "2026-12-13T22:06:31.889701+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=3167",
-      "observedAt": "2026-12-13T11:18:23.929287+00:00"
+      "observedAt": "2026-12-13T22:06:32.923384+00:00"
+    },
+    {
+      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261001&stockNo=2485",
+      "observedAt": "2026-12-13T22:06:33.970110+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20260801&stockNo=2374",
-      "observedAt": "2026-12-13T11:18:24.985475+00:00"
+      "observedAt": "2026-12-13T22:06:34.924786+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261101&stockNo=3051",
-      "observedAt": "2026-12-13T11:18:25.998397+00:00"
-    },
-    {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20260901&stockNo=2485",
-      "observedAt": "2026-12-13T11:18:26.818326+00:00"
+      "observedAt": "2026-12-13T22:06:35.932526+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=3189",
-      "observedAt": "2026-12-13T11:18:27.805232+00:00"
+      "observedAt": "2026-12-13T22:06:36.885171+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=3443",
-      "observedAt": "2026-12-13T11:18:29.237999+00:00"
+      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20260901&stockNo=2485",
+      "observedAt": "2026-12-13T22:06:37.935230+00:00"
+    },
+    {
+      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=3450",
+      "observedAt": "2026-12-13T22:06:38.779190+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261001&stockNo=3051",
-      "observedAt": "2026-12-13T11:18:30.013769+00:00"
+      "observedAt": "2026-12-13T22:06:39.744653+00:00"
+    },
+    {
+      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=3605",
+      "observedAt": "2026-12-13T22:06:40.773156+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20260801&stockNo=2485",
-      "observedAt": "2026-12-13T11:18:30.981254+00:00"
-    },
-    {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=3518",
-      "observedAt": "2026-12-13T11:18:31.972796+00:00"
-    },
-    {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=3593",
-      "observedAt": "2026-12-13T11:18:33.203528+00:00"
-    },
-    {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20260901&stockNo=3051",
-      "observedAt": "2026-12-13T11:18:33.996925+00:00"
-    },
-    {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=3653",
-      "observedAt": "2026-12-13T11:18:34.948830+00:00"
+      "observedAt": "2026-12-13T22:06:41.795691+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=3665",
-      "observedAt": "2026-12-13T11:18:35.896304+00:00"
+      "observedAt": "2026-12-13T22:06:42.980294+00:00"
+    },
+    {
+      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20260901&stockNo=3051",
+      "observedAt": "2026-12-13T22:06:43.743716+00:00"
+    },
+    {
+      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=3715",
+      "observedAt": "2026-12-13T22:06:44.601474+00:00"
+    },
+    {
+      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=4720",
+      "observedAt": "2026-12-13T22:06:45.786077+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=4916",
-      "observedAt": "2026-12-13T11:18:36.938826+00:00"
+      "observedAt": "2026-12-13T22:06:46.643736+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20260801&stockNo=3051",
-      "observedAt": "2026-12-13T11:18:37.809640+00:00"
+      "observedAt": "2026-12-13T22:06:47.773650+00:00"
+    },
+    {
+      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=4960",
+      "observedAt": "2026-12-13T22:06:48.781777+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=6209",
-      "observedAt": "2026-12-13T11:18:38.974184+00:00"
+      "observedAt": "2026-12-13T22:06:49.780469+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=6213",
-      "observedAt": "2026-12-13T11:18:39.762051+00:00"
+      "observedAt": "2026-12-13T22:06:50.905631+00:00"
+    },
+    {
+      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=6225",
+      "observedAt": "2026-12-13T22:06:51.929077+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=6272",
-      "observedAt": "2026-12-13T11:18:40.829087+00:00"
+      "observedAt": "2026-12-13T22:06:52.604669+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=6278",
-      "observedAt": "2026-12-13T11:18:41.764367+00:00"
+      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=6415",
+      "observedAt": "2026-12-13T22:06:53.623491+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=6442",
-      "observedAt": "2026-12-13T11:18:43.329139+00:00"
+      "observedAt": "2026-12-13T22:06:54.739665+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=6515",
-      "observedAt": "2026-12-13T11:18:43.641627+00:00"
+      "observedAt": "2026-12-13T22:06:55.627232+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261101&stockNo=6272",
-      "observedAt": "2026-12-13T11:18:44.812189+00:00"
-    },
-    {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=6533",
-      "observedAt": "2026-12-13T11:18:45.638763+00:00"
-    },
-    {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261101&stockNo=6442",
-      "observedAt": "2026-12-13T11:18:47.374437+00:00"
+      "observedAt": "2026-12-13T22:06:56.912146+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=6715",
-      "observedAt": "2026-12-13T11:18:47.947745+00:00"
+      "observedAt": "2026-12-13T22:06:57.610818+00:00"
+    },
+    {
+      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261101&stockNo=6442",
+      "observedAt": "2026-12-13T22:06:58.636779+00:00"
+    },
+    {
+      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=6830",
+      "observedAt": "2026-12-13T22:06:59.783099+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261001&stockNo=6272",
-      "observedAt": "2026-12-13T11:18:48.815432+00:00"
+      "observedAt": "2026-12-13T22:07:00.835797+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=6873",
-      "observedAt": "2026-12-13T11:18:49.977485+00:00"
+      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=7610",
+      "observedAt": "2026-12-13T22:07:01.785589+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261001&stockNo=6442",
-      "observedAt": "2026-12-13T11:18:50.834689+00:00"
+      "observedAt": "2026-12-13T22:07:03.017188+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=6908",
-      "observedAt": "2026-12-13T11:18:51.851567+00:00"
+      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=7730",
+      "observedAt": "2026-12-13T22:07:03.945644+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20260901&stockNo=6272",
-      "observedAt": "2026-12-13T11:18:52.981184+00:00"
+      "observedAt": "2026-12-13T22:07:04.787142+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=6933",
-      "observedAt": "2026-12-13T11:18:53.942753+00:00"
+      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=7740",
+      "observedAt": "2026-12-13T22:07:05.787459+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20260901&stockNo=6442",
-      "observedAt": "2026-12-13T11:18:54.823134+00:00"
+      "observedAt": "2026-12-13T22:07:06.969471+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261101&stockNo=6908",
-      "observedAt": "2026-12-13T11:18:55.829503+00:00"
+      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=7750",
+      "observedAt": "2026-12-13T22:07:07.758630+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20260801&stockNo=6272",
-      "observedAt": "2026-12-13T11:18:57.019890+00:00"
+      "observedAt": "2026-12-13T22:07:08.964547+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=7769",
-      "observedAt": "2026-12-13T11:18:57.639126+00:00"
+      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=7765",
+      "observedAt": "2026-12-13T22:07:09.757951+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20260801&stockNo=6442",
-      "observedAt": "2026-12-13T11:18:58.827488+00:00"
+      "observedAt": "2026-12-13T22:07:10.800547+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261001&stockNo=6908",
-      "observedAt": "2026-12-13T11:19:00.028043+00:00"
-    },
-    {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=7788",
-      "observedAt": "2026-12-13T11:19:00.811879+00:00"
+      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=7769",
+      "observedAt": "2026-12-13T22:07:11.604185+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=7795",
-      "observedAt": "2026-12-13T11:19:02.050047+00:00"
-    },
-    {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=7823",
-      "observedAt": "2026-12-13T11:19:02.811818+00:00"
-    },
-    {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20260901&stockNo=6908",
-      "observedAt": "2026-12-13T11:19:04.187921+00:00"
+      "observedAt": "2026-12-13T22:07:12.634515+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=8021",
-      "observedAt": "2026-12-13T11:19:05.066174+00:00"
+      "observedAt": "2026-12-13T22:07:14.065578+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=8046",
-      "observedAt": "2026-12-13T11:19:05.942664+00:00"
-    },
-    {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261101&stockNo=7823",
-      "observedAt": "2026-12-13T11:19:07.168618+00:00"
-    },
-    {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20260801&stockNo=6908",
-      "observedAt": "2026-12-13T11:19:07.985599+00:00"
+      "observedAt": "2026-12-13T22:07:14.784534+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=8466",
-      "observedAt": "2026-12-13T11:19:08.937725+00:00"
+      "observedAt": "2026-12-13T22:07:15.806171+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=8996",
-      "observedAt": "2026-12-13T11:19:09.639050+00:00"
+      "observedAt": "2026-12-13T22:07:16.794113+00:00"
     },
     {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261001&stockNo=7823",
-      "observedAt": "2026-12-13T11:19:10.816472+00:00"
-    },
-    {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=9103",
-      "observedAt": "2026-12-13T11:19:11.987489+00:00"
+      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261201&stockNo=9110",
+      "observedAt": "2026-12-13T22:07:17.791486+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261101&stockNo=8466",
-      "observedAt": "2026-12-13T11:19:12.946229+00:00"
-    },
-    {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20260901&stockNo=7823",
-      "observedAt": "2026-12-13T11:19:13.829654+00:00"
+      "observedAt": "2026-12-13T22:07:18.790709+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261001&stockNo=8466",
-      "observedAt": "2026-12-13T11:19:14.783124+00:00"
-    },
-    {
-      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20260801&stockNo=7823",
-      "observedAt": "2026-12-13T11:19:15.991828+00:00"
+      "observedAt": "2026-12-13T22:07:19.954797+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20260901&stockNo=8466",
-      "observedAt": "2026-12-13T11:19:16.784215+00:00"
+      "observedAt": "2026-12-13T22:07:21.088210+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20260801&stockNo=8466",
-      "observedAt": "2026-12-13T11:19:18.109832+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=1591&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:18.675437+00:00"
+      "observedAt": "2026-12-13T22:07:22.657139+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=1799&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:20.859111+00:00"
+      "observedAt": "2026-12-13T22:07:23.312803+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=1591&date=2026%2F11%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:22.670294+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=2221&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:23.545443+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=1799&date=2026%2F11%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:23.672044+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=1591&date=2026%2F12%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:07:24.286645+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=1815&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:24.520026+00:00"
+      "observedAt": "2026-12-13T22:07:25.366616+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=1591&date=2026%2F10%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:24.666256+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=1799&date=2026%2F11%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:07:27.325728+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=3073&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:26.260904+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=1591&date=2026%2F11%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:07:28.271023+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=3105&date=2026%2F12%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:07:29.293816+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=1799&date=2026%2F10%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:26.671299+00:00"
+      "observedAt": "2026-12-13T22:07:30.301086+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=2221&date=2026%2F12%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:07:31.185587+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=1591&date=2026%2F10%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:07:31.631086+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=3131&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:27.670773+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=1591&date=2026%2F09%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:32.339338+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=1591&date=2026%2F08%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:32.798711+00:00"
+      "observedAt": "2026-12-13T22:07:32.264595+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=1799&date=2026%2F09%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:32.940224+00:00"
+      "observedAt": "2026-12-13T22:07:34.512112+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=3073&date=2026%2F11%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:33.042438+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=1591&date=2026%2F09%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:07:35.271143+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=3363&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:33.798611+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=1799&date=2026%2F08%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:34.787647+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=3073&date=2026%2F10%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:36.376422+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=3285&date=2026%2F12%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:07:35.463466+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=3441&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:36.800210+00:00"
+      "observedAt": "2026-12-13T22:07:36.337106+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=1799&date=2026%2F08%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:07:37.260378+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=1591&date=2026%2F08%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:07:38.223730+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=3455&date=2026%2F12%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:07:39.238671+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=3498&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:37.800040+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=3163&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:38.419497+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=3073&date=2026%2F09%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:38.797879+00:00"
+      "observedAt": "2026-12-13T22:07:40.250928+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=3529&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:39.797832+00:00"
+      "observedAt": "2026-12-13T22:07:41.233529+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=3693&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:42.324389+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=3558&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:42.771324+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=3073&date=2026%2F08%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:43.692639+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=4174&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:44.253256+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=4533&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:45.251647+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=4568&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:45.794526+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=3685&date=2026%2F12%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:07:42.266437+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=4577&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:47.812624+00:00"
+      "observedAt": "2026-12-13T22:07:44.230959+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=5013&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:47.853833+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=4174&date=2026%2F12%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:07:45.252176+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=4533&date=2026%2F11%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:49.673539+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=5205&date=2026%2F12%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:07:45.647571+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=5230&date=2026%2F12%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:07:46.728330+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=5475&date=2026%2F12%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:07:48.666830+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=5464&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:49.811918+00:00"
+      "observedAt": "2026-12-13T22:07:49.805071+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=5490&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:50.807369+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6140&date=2026%2F12%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:07:51.051312+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6148&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:52.348192+00:00"
+      "observedAt": "2026-12-13T22:07:51.421670+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=4533&date=2026%2F10%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:52.825942+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6150&date=2026%2F12%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:07:52.346713+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6173&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:53.823803+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=5490&date=2026%2F12%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:07:52.964770+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=5490&date=2026%2F11%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:54.822832+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6223&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:55.799550+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=4533&date=2026%2F09%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:56.808660+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6233&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:57.798486+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6190&date=2026%2F12%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:07:53.254351+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6245&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:19:59.781215+00:00"
+      "observedAt": "2026-12-13T22:07:55.260081+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=5490&date=2026%2F10%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:00.360805+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=4533&date=2026%2F08%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:00.807829+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6274&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:01.790944+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=5490&date=2026%2F11%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:07:56.259793+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6245&date=2026%2F11%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:02.784774+00:00"
+      "observedAt": "2026-12-13T22:07:58.241271+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=5490&date=2026%2F09%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:03.811248+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6274&date=2026%2F12%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:07:58.785443+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6418&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:04.913969+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6488&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:05.802420+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=5490&date=2026%2F08%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:07.817411+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=5490&date=2026%2F10%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:07:59.209512+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6245&date=2026%2F10%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:08.233640+00:00"
+      "observedAt": "2026-12-13T22:08:00.210913+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6538&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:09.735962+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6223&date=2026%2F12%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:08:00.445507+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6588&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:10.616958+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6425&date=2026%2F12%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:08:01.219623+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6590&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:10.793485+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=5490&date=2026%2F09%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:08:02.252497+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6245&date=2026%2F09%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:11.780131+00:00"
+      "observedAt": "2026-12-13T22:08:03.262904+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6690&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:12.778919+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6510&date=2026%2F12%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:08:05.984951+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6588&date=2026%2F11%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:13.791406+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6535&date=2026%2F12%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:08:06.138178+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6590&date=2026%2F11%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:14.787637+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=5490&date=2026%2F08%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:08:06.776567+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6590&date=2026%2F12%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:08:08.724121+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6620&date=2026%2F12%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:08:09.268671+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6245&date=2026%2F08%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:15.818172+00:00"
+      "observedAt": "2026-12-13T22:08:09.287342+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6588&date=2026%2F10%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:17.780173+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6690&date=2026%2F12%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:08:10.312957+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6590&date=2026%2F11%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:08:11.691080+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6693&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:18.690411+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6590&date=2026%2F10%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:19.675385+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6708&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:19.805093+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6588&date=2026%2F09%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:20.790668+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6693&date=2026%2F11%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:23.462608+00:00"
+      "observedAt": "2026-12-13T22:08:13.747343+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6751&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:24.593236+00:00"
+      "observedAt": "2026-12-13T22:08:14.223138+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6588&date=2026%2F08%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:24.787572+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6708&date=2026%2F12%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:08:15.176337+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6590&date=2026%2F09%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:26.470136+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6590&date=2026%2F10%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:08:15.236506+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6693&date=2026%2F11%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:08:16.631030+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6865&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:26.816417+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6693&date=2026%2F10%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:27.115626+00:00"
+      "observedAt": "2026-12-13T22:08:17.682696+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6870&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:27.785778+00:00"
+      "observedAt": "2026-12-13T22:08:18.238670+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6590&date=2026%2F08%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:28.803696+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6590&date=2026%2F09%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:08:20.175302+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6925&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:29.783592+00:00"
+      "observedAt": "2026-12-13T22:08:21.705688+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6693&date=2026%2F09%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:31.247131+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6693&date=2026%2F10%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:08:21.737420+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=7714&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:32.665506+00:00"
+      "observedAt": "2026-12-13T22:08:22.273554+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6590&date=2026%2F08%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:08:23.631788+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=7717&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:33.653141+00:00"
+      "observedAt": "2026-12-13T22:08:24.649791+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=7856&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:33.784598+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6693&date=2026%2F08%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:34.806569+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6693&date=2026%2F09%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:08:25.280841+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=7714&date=2026%2F11%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:35.789333+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=8043&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:36.797778+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=7856&date=2026%2F11%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:38.132580+00:00"
+      "observedAt": "2026-12-13T22:08:26.649314+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=8155&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:38.833653+00:00"
+      "observedAt": "2026-12-13T22:08:28.260416+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=7856&date=2026%2F12%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:08:28.514675+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=6693&date=2026%2F08%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:08:29.625346+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=7714&date=2026%2F10%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:39.804895+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=8272&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:40.787777+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=7856&date=2026%2F10%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:41.787073+00:00"
+      "observedAt": "2026-12-13T22:08:30.795248+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=8155&date=2026%2F11%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:42.804332+00:00"
+      "observedAt": "2026-12-13T22:08:31.647950+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=7714&date=2026%2F09%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:44.190662+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=8272&date=2026%2F12%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:08:34.285173+00:00"
     },
     {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=8358&date=2026%2F12%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:44.786255+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=7856&date=2026%2F09%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:45.791192+00:00"
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=7856&date=2026%2F11%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:08:34.904157+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=8155&date=2026%2F10%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:47.200360+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=7714&date=2026%2F08%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:47.777317+00:00"
-    },
-    {
-      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=7856&date=2026%2F08%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:48.786609+00:00"
+      "observedAt": "2026-12-13T22:08:38.136385+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=8155&date=2026%2F09%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:49.788491+00:00"
+      "observedAt": "2026-12-13T22:08:38.632654+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=7714&date=2026%2F09%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:08:38.750322+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=7856&date=2026%2F10%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:08:39.921657+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=7714&date=2026%2F08%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:08:41.232365+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=8155&date=2026%2F08%2F01&id=&response=json",
-      "observedAt": "2026-12-13T11:20:50.790104+00:00"
+      "observedAt": "2026-12-13T22:08:41.288845+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=7856&date=2026%2F09%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:08:43.852921+00:00"
+    },
+    {
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=7856&date=2026%2F08%2F01&id=&response=json",
+      "observedAt": "2026-12-13T22:08:44.326145+00:00"
     },
     {
       "url": "https://www.twse.com.tw/exchangeReport/TWTB4U?response=json&date=20261211&selectType=All",
-      "observedAt": "2026-12-13T11:20:52.907475+00:00"
+      "observedAt": "2026-12-13T22:08:45.903175+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/web/stock/trading/intraday_stat/intraday_trading_stat_result.php?l=zh-tw&d=115%2F12%2F11&s=0%2Casc%2C0&o=json",
-      "observedAt": "2026-12-13T11:20:58.281112+00:00"
+      "observedAt": "2026-12-13T22:08:46.191697+00:00"
     },
     {
       "url": "https://www.twse.com.tw/rwd/zh/fund/T86?response=json&date=20261207&selectType=ALLBUT0999",
-      "observedAt": "2026-12-13T11:21:01.016343+00:00"
+      "observedAt": "2026-12-13T22:08:48.371495+00:00"
     },
     {
       "url": "https://www.twse.com.tw/rwd/zh/fund/T86?response=json&date=20261208&selectType=ALLBUT0999",
-      "observedAt": "2026-12-13T11:21:02.613460+00:00"
+      "observedAt": "2026-12-13T22:08:50.750433+00:00"
     },
     {
       "url": "https://www.twse.com.tw/rwd/zh/fund/T86?response=json&date=20261209&selectType=ALLBUT0999",
-      "observedAt": "2026-12-13T11:21:04.002307+00:00"
+      "observedAt": "2026-12-13T22:08:53.119039+00:00"
     },
     {
       "url": "https://www.twse.com.tw/rwd/zh/fund/T86?response=json&date=20261210&selectType=ALLBUT0999",
-      "observedAt": "2026-12-13T11:21:05.670227+00:00"
+      "observedAt": "2026-12-13T22:08:55.850037+00:00"
     },
     {
       "url": "https://www.twse.com.tw/rwd/zh/fund/T86?response=json&date=20261211&selectType=ALLBUT0999",
-      "observedAt": "2026-12-13T11:21:06.755158+00:00"
+      "observedAt": "2026-12-13T22:08:57.097315+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/web/stock/3insti/daily_trade/3itrade_hedge_result.php?l=zh-tw&o=json&se=EW&t=D&d=115%2F12%2F07",
-      "observedAt": "2026-12-13T11:21:07.859673+00:00"
+      "observedAt": "2026-12-13T22:08:59.097536+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/web/stock/3insti/daily_trade/3itrade_hedge_result.php?l=zh-tw&o=json&se=EW&t=D&d=115%2F12%2F08",
-      "observedAt": "2026-12-13T11:21:08.574120+00:00"
+      "observedAt": "2026-12-13T22:09:07.440576+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/web/stock/3insti/daily_trade/3itrade_hedge_result.php?l=zh-tw&o=json&se=EW&t=D&d=115%2F12%2F09",
-      "observedAt": "2026-12-13T11:21:11.331130+00:00"
+      "observedAt": "2026-12-13T22:09:08.203287+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/web/stock/3insti/daily_trade/3itrade_hedge_result.php?l=zh-tw&o=json&se=EW&t=D&d=115%2F12%2F10",
-      "observedAt": "2026-12-13T11:21:13.808355+00:00"
+      "observedAt": "2026-12-13T22:09:09.200120+00:00"
     },
     {
       "url": "https://www.tpex.org.tw/web/stock/3insti/daily_trade/3itrade_hedge_result.php?l=zh-tw&o=json&se=EW&t=D&d=115%2F12%2F11",
-      "observedAt": "2026-12-13T11:21:14.460594+00:00"
+      "observedAt": "2026-12-13T22:09:10.205462+00:00"
     }
   ],
   "ingestionErrors": [],
@@ -1135705,7 +1135582,7 @@
     "TWSE": "all 1089 common stocks; full official attention feed; risk-stock price history prioritized",
     "TPEX": "all 898 common stocks; full official attention feed; risk-stock price history prioritized"
   },
-  "historyRefreshBatch": 4,
+  "historyRefreshBatch": 1,
   "historyRefreshBatches": 5,
   "rulesVersion": "TW-MARKETS-2026-08-10-v0.6",
   "predictionLabel": "三個交易日處置風險・官方隔日候選優先"
