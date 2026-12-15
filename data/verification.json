@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "kind": "Historical announcement arithmetic reconciliation, not prediction backtest",
-  "compared": 375,
+  "compared": 371,
   "skipped": 50,
   "failures": [],
   "checks": [
@@ -17,13 +17,6 @@
       "date": "2026-11-19",
       "announced": -29.96,
       "calculated": -29.96,
-      "pass": true
-    },
-    {
-      "code": "1303",
-      "date": "2026-08-31",
-      "announced": 25.08,
-      "calculated": 25.08,
       "pass": true
     },
     {
@@ -101,6 +94,13 @@
       "date": "2026-09-23",
       "announced": 32.91,
       "calculated": 32.91,
+      "pass": true
+    },
+    {
+      "code": "1795",
+      "date": "2026-12-15",
+      "announced": 33.21,
+      "calculated": 33.21,
       "pass": true
     },
     {
@@ -797,13 +797,6 @@
       "pass": true
     },
     {
-      "code": "3008",
-      "date": "2026-08-31",
-      "announced": 32.54,
-      "calculated": 32.54,
-      "pass": true
-    },
-    {
       "code": "3016",
       "date": "2026-10-02",
       "announced": 32.41,
@@ -1032,13 +1025,6 @@
       "date": "2026-09-01",
       "announced": 44.44,
       "calculated": 44.44,
-      "pass": true
-    },
-    {
-      "code": "3406",
-      "date": "2026-08-31",
-      "announced": 45.2,
-      "calculated": 45.2,
       "pass": true
     },
     {
@@ -1463,6 +1449,13 @@
     },
     {
       "code": "4958",
+      "date": "2026-12-15",
+      "announced": -29.49,
+      "calculated": -29.49,
+      "pass": true
+    },
+    {
+      "code": "4958",
       "date": "2026-12-14",
       "announced": -33.52,
       "calculated": -33.52,
@@ -1655,13 +1648,6 @@
       "date": "2026-09-01",
       "announced": 40.16,
       "calculated": 40.16,
-      "pass": true
-    },
-    {
-      "code": "6226",
-      "date": "2026-08-31",
-      "announced": 42.47,
-      "calculated": 42.47,
       "pass": true
     },
     {
@@ -1910,6 +1896,13 @@
       "pass": true
     },
     {
+      "code": "6550",
+      "date": "2026-12-15",
+      "announced": 35.07,
+      "calculated": 35.07,
+      "pass": true
+    },
+    {
       "code": "6668",
       "date": "2026-10-16",
       "announced": 32.34,
@@ -2064,13 +2057,6 @@
       "pass": true
     },
     {
-      "code": "6715",
-      "date": "2026-08-31",
-      "announced": -32.47,
-      "calculated": -32.47,
-      "pass": true
-    },
-    {
       "code": "6805",
       "date": "2026-12-14",
       "announced": -33.51,
@@ -2089,13 +2075,6 @@
       "date": "2026-09-01",
       "announced": 30.34,
       "calculated": 30.34,
-      "pass": true
-    },
-    {
-      "code": "6805",
-      "date": "2026-08-31",
-      "announced": 28.09,
-      "calculated": 28.09,
       "pass": true
     },
     {
@@ -2229,13 +2208,6 @@
       "date": "2026-09-01",
       "announced": 50.37,
       "calculated": 50.37,
-      "pass": true
-    },
-    {
-      "code": "6933",
-      "date": "2026-08-31",
-      "announced": 45.26,
-      "calculated": 45.26,
       "pass": true
     },
     {
@@ -2414,13 +2386,6 @@
       "pass": true
     },
     {
-      "code": "7788",
-      "date": "2026-08-31",
-      "announced": 25.11,
-      "calculated": 25.11,
-      "pass": true
-    },
-    {
       "code": "7795",
       "date": "2026-12-11",
       "announced": -28.72,
@@ -2509,6 +2474,13 @@
       "date": "2026-11-19",
       "announced": -34.63,
       "calculated": -34.63,
+      "pass": true
+    },
+    {
+      "code": "8046",
+      "date": "2026-12-15",
+      "announced": -32.18,
+      "calculated": -32.18,
       "pass": true
     },
     {
@@ -2637,11 +2609,9 @@
       "officialReason": "115年12月11日至115年12月14日連續二次",
       "reconstructed": {
         "official": true,
-        "paths": [
-          "第一款連續三日"
-        ],
-        "firstStreak": 2,
-        "anyStreak": 2,
+        "paths": [],
+        "firstStreak": 0,
+        "anyStreak": 0,
         "tenCount": 2,
         "thirtyCount": 7
       }
@@ -2651,11 +2621,9 @@
       "officialReason": "115年12月11日至115年12月14日連續二次",
       "reconstructed": {
         "official": true,
-        "paths": [
-          "第一款連續三日"
-        ],
-        "firstStreak": 2,
-        "anyStreak": 2,
+        "paths": [],
+        "firstStreak": 0,
+        "anyStreak": 0,
         "tenCount": 2,
         "thirtyCount": 6
       }
@@ -2665,11 +2633,9 @@
       "officialReason": "115年12月11日至115年12月14日連續二次",
       "reconstructed": {
         "official": true,
-        "paths": [
-          "第一款連續三日"
-        ],
-        "firstStreak": 2,
-        "anyStreak": 2,
+        "paths": [],
+        "firstStreak": 0,
+        "anyStreak": 0,
         "tenCount": 2,
         "thirtyCount": 3
       }
@@ -2679,18 +2645,16 @@
       "officialReason": "115年12月11日至115年12月14日連續二次",
       "reconstructed": {
         "official": true,
-        "paths": [
-          "第一款連續三日"
-        ],
-        "firstStreak": 2,
-        "anyStreak": 2,
-        "tenCount": 2,
-        "thirtyCount": 4
+        "paths": [],
+        "firstStreak": 0,
+        "anyStreak": 0,
+        "tenCount": 0,
+        "thirtyCount": 0
       }
     },
     {
-      "code": "6274",
-      "officialReason": "115年12月11日至115年12月14日連續二次",
+      "code": "3564",
+      "officialReason": "115年12月14日至115年12月15日連續二次",
       "reconstructed": {
         "official": true,
         "paths": [
@@ -2699,7 +2663,35 @@
         "firstStreak": 2,
         "anyStreak": 2,
         "tenCount": 2,
-        "thirtyCount": 4
+        "thirtyCount": 2
+      }
+    },
+    {
+      "code": "4198",
+      "officialReason": "115年12月14日至115年12月15日連續二次",
+      "reconstructed": {
+        "official": true,
+        "paths": [
+          "第一款連續三日"
+        ],
+        "firstStreak": 2,
+        "anyStreak": 2,
+        "tenCount": 2,
+        "thirtyCount": 2
+      }
+    },
+    {
+      "code": "6423",
+      "officialReason": "115年12月14日至115年12月15日連續二次",
+      "reconstructed": {
+        "official": true,
+        "paths": [
+          "第一款連續三日"
+        ],
+        "firstStreak": 2,
+        "anyStreak": 2,
+        "tenCount": 2,
+        "thirtyCount": 2
       }
     }
   ]
